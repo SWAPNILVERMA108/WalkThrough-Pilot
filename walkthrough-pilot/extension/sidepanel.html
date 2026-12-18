@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="sidepanel.css"><title>WalkThrough Pilot</title></head>
+<body>
+  <main>
+    <h1>WalkThrough Pilot</h1>
+    <p class="intro">Tell me what you want to do. I’ll point; you stay in control.</p>
+    <label for="goal">Your goal</label>
+    <div class="goal-row"><textarea id="goal" rows="3" placeholder="Example: pay my electricity bill"></textarea><button id="mic" class="icon" title="Speak your goal" aria-label="Speak your goal">🎤</button></div>
+    <p id="speech-message" class="small" aria-live="polite"></p>
+    <label for="language">Language</label>
+    <select id="language"><option value="en">English</option><option value="hi">हिन्दी / Hindi</option></select>
+    <div class="settings">
+      <label><input id="voice" type="checkbox"> Read instructions aloud</label>
+      <label><input id="largeText" type="checkbox"> Large text</label>
+    </div>
+    <div class="actions"><button id="start" class="primary">Start</button><button id="stuck">I’m stuck</button><button id="stop" class="danger">Stop</button></div>
+    <section class="status" aria-live="polite">
+      <p class="step" id="step">Ready when you are</p>
+      <p id="instruction">Enter a goal, then choose Start.</p>
+    </section>
+    <section><h2>Completed steps</h2><ol id="history"><li>No completed steps yet.</li></ol></section>
+  </main>
+  <script src="sidepanel.js"></script>
+</body>
+</html>

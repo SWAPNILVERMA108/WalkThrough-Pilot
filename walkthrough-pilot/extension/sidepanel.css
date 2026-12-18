@@ -1,0 +1,9 @@
+:root { color: #17233a; background: #f6f8fc; font: 15px/1.45 system-ui, sans-serif; }
+* { box-sizing: border-box; } body { margin: 0; } main { padding: 18px; max-width: 480px; margin: auto; }
+h1 { font-size: 24px; margin: 0 0 4px; color: #153e75; } h2 { font-size: 16px; margin-top: 24px; } .intro, .small { color: #506176; margin-top: 4px; }
+label { display: block; font-weight: 650; margin-top: 15px; } textarea, select { width: 100%; border: 1px solid #aebbd0; border-radius: 7px; padding: 9px; font: inherit; background: #fff; }
+.goal-row { display: flex; gap: 7px; } .icon { width: 45px; border-radius: 7px; border: 1px solid #aebbd0; background: white; font-size: 20px; }
+.settings { margin-top: 12px; } .settings label { margin: 7px 0; font-weight: 500; } input[type="checkbox"] { accent-color: #2563eb; }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 19px; } button { padding: 9px 12px; border: 1px solid #8da0bc; border-radius: 7px; background: #fff; cursor: pointer; font: inherit; } button:hover { filter: brightness(.96); } .primary { background: #2563eb; color: #fff; border-color: #2563eb; } .danger { color: #a61b1b; }
+.status { margin-top: 20px; padding: 13px; border-radius: 8px; background: #e9f2ff; border-left: 4px solid #2563eb; } .status p { margin: 0; } .step { color: #36506f; font-size: 13px; font-weight: 700; text-transform: uppercase; } #instruction { font-size: 17px; font-weight: 650; margin-top: 5px; } .error { color: #a61b1b; } .done { color: #17653a; } ol { padding-left: 24px; color: #43536b; } li { margin: 6px 0; }
+body.large { font-size: 18px; } body.large h1 { font-size: 30px; } body.large #instruction { font-size: 22px; } body.large button, body.large textarea, body.large select { font-size: 18px; }

@@ -1,0 +1,6 @@
+.wtp-overlay { box-sizing: border-box; position: fixed; z-index: 2147483647; pointer-events: none; }
+.wtp-box { border: 3px solid #2563eb; border-radius: 8px; box-shadow: 0 0 0 5px rgba(37, 99, 235, .22), 0 0 20px rgba(37, 99, 235, .75); animation: wtp-pulse 1.4s infinite; }
+.wtp-tip { max-width: min(340px, calc(100vw - 24px)); padding: 12px 15px; border-radius: 10px; background: #102a43; color: #fff; font: 600 15px/1.4 system-ui, sans-serif; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+.wtp-tip::before { content: ""; position: absolute; top: -7px; left: 22px; border-left: 8px solid transparent; border-right: 8px solid transparent; border-bottom: 8px solid #102a43; }
+.wtp-tip.wtp-large { font-size: 20px; max-width: min(430px, calc(100vw - 24px)); }
+@keyframes wtp-pulse { 50% { box-shadow: 0 0 0 9px rgba(37, 99, 235, .1), 0 0 25px rgba(37, 99, 235, .9); } }
